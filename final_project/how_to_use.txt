@@ -1,0 +1,3 @@
+& "C:\python_basic\ayu\capstone\ayuproject(real)\feature\.venv_uart\Scripts\python.exe" "C:\python_basic\ayu\final_project\feature\AYU_main3_V18_crowd(final).py"
+
+터미널 열어서 쓰면됨
